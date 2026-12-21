@@ -361,7 +361,7 @@ function genT(){
  return r;}
 function blocked(x1,z1,x2,z2){const n=Math.ceil(Math.hypot(x2-x1,z2-z1)/1.2);for(let i=1;i<n;i++){const x=x1+(x2-x1)*i/n,z=z1+(z2-z1)*i/n;if(OB.some(o=>Math.abs(x-o.x)<o.w+.15&&Math.abs(z-o.z)<o.d+.15))return true;}return false;}
 /* ===== DÁN CẤU HÌNH FIREBASE Ở ĐÂY (xem HUONG-DAN-DANG-NHAP.md) ===== */
-const FB_CONFIG={apiKey:'',authDomain:'',projectId:'',appId:''};
+const FB_CONFIG={apiKey:'AIzaSyBCo3Ik2CkSVceUCMze9K18IIE_NL1nr7o',authDomain:'hop-thep.firebaseapp.com',projectId:'hop-thep',appId:'1:1005883501825:web:efbe0a92c7bd997e3bbf00'};
 /* ===== HẾT PHẦN CẤU HÌNH ===== */
 let fbOK=false,db=null,auth=null,user=null,ct=null,rkT=0;
 const esc=s=>{const d=document.createElement('div');d.textContent=s;return d.innerHTML.replace(/"/g,'&quot;');};
